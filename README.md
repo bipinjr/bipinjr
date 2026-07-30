@@ -227,45 +227,6 @@ Worked on ML-focused tasks and project-based learning as part of a remote intern
 
 ---
 
-## GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=bipinjr&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD&rank_icon=github" />
-  <img height="180em" src="https://streak-stats.demolab.com?user=bipinjr&theme=midnight-purple&hide_border=true&background=00000000&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bipinjr&layout=compact&theme=midnight-purple&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=C4B5FD" />
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=bipinjr&theme=algolia&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bipinjr&bg_color=000000&color=A78BFA&line=8B5CF6&point=C4B5FD&area=true&hide_border=true&title_color=FFFFFF" />
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/bipinjr/bipinjr/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
-
----
-
 ## Current Focus
 
 ```yaml
