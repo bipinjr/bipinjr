@@ -41,7 +41,7 @@
 
 ## About
 
-Second-year BCA student with internship experience across **full-stack engineering** and AI/ML, focused on building production-minded systems that combine strong software fundamentals, applied intelligence, and modern developer tooling. My work centers on scalable backend systems, intelligent user-facing products, cloud-oriented deployment practices, and end-to-end product engineering with a recruiter-friendly emphasis on execution, maintainability, and impact.
+Third-year BCA student with internship experience across **full-stack engineering** and AI/ML, focused on building production-minded systems that combine strong software fundamentals, applied intelligence, and modern developer tooling. My work centers on scalable backend systems, intelligent user-facing products, cloud-oriented deployment practices, and end-to-end product engineering with a recruiter-friendly emphasis on execution, maintainability, and impact.
 
 I approach development with an engineering-first mindset: design clean architectures, ship practical solutions, optimize performance, and align technical implementation with real user value. My background spans machine learning workflows, React-based interfaces, REST API development, computer vision, data-driven products, and real-time application features powered by modern cloud and database stacks.
 
