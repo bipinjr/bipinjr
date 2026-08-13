@@ -84,7 +84,9 @@ I approach development with an engineering-first mindset: design clean architect
 | Audio Intelligence | Intermediate | MFCC, chroma, mel-spectrogram extraction, speech emotion recognition pipelines |
 | Model Deployment | Intermediate | Colab-based reproducible demos, deployment-ready experimentation, practical inference setups |
 | MLOps Foundations | Intermediate | Model optimization, evaluation discipline, ML infrastructure awareness, CI/CD-oriented engineering |
-| Applied AI Products | Advanced | Healthcare ML prototypes, farm intelligence systems, rescue platforms, real-world AI-enabled workflows |
+| Applied AI Products | Advanced | Healthcare ML prototypes, rescue platforms, real-world AI-enabled workflows |
+
+</details>
 
 ---
 
@@ -147,25 +149,6 @@ I approach development with an engineering-first mindset: design clean architect
 
 </details>
 
-<details>
-  <summary><strong>KRISHIDRISHTI | AI Farm Intelligence Platform</strong></summary>
-
-  <br/>
-
-  An AI-powered agricultural intelligence platform built to help farmers make informed decisions through predictive insights, weather-aware recommendations, and accessible multilingual product design.
-
-  | Metric | Details |
-  |---|---|
-  | Stack | React, Supabase, Leaflet, Tailwind CSS, Vercel |
-  | Scale | Crop loss prediction, disease guidance, weather insights, multilingual support |
-  | Performance | Real-time database-backed delivery of farm intelligence features |
-  | Impact | Supported data-driven agriculture use cases and community knowledge sharing |
-  | Repository | [GitHub](https://github.com/bipinjr) |
-
-  KRISHIDRISHTI reflects an ability to design technology for underserved and high-impact sectors. The project combines product empathy, modern web architecture, and AI-enabled advisory workflows into a practical platform aligned with real-world field usage.
-
-</details>
-
 ---
 
 ## Experience
@@ -204,10 +187,10 @@ Worked on ML-focused tasks and project-based learning as part of a remote intern
 
 | Recognition | Details |
 |---|---|
-| Multi-Domain Engineering Experience | Built across AI/ML, civic-tech, agri-tech, event-tech, and full-stack product systems |
+| Multi-Domain Engineering Experience | Built across AI/ML, civic-tech, event-tech, and full-stack product systems |
 | Internship Exposure | Hands-on experience across four internships in AI/ML engineering and full-stack development |
 | Product Leadership | Served as Tech Lead and delivered a live event management platform |
-| Applied AI Portfolio | Developed projects in speech emotion recognition, healthcare ML, and intelligent farm assistance |
+| Applied AI Portfolio | Developed projects in speech emotion recognition, healthcare ML, and intelligent rescue coordination |
 | Open Source | Accepted contributor — ELUSOC 2026 |
 | Hackathons | Built SELLEZY, an AI Retail Intelligence Suite, with Team Brainstorm |
 
