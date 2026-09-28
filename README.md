@@ -173,7 +173,7 @@ Contributed to applied machine learning systems focused on healthcare and recogn
 
 `Python` `Machine Learning` `Deep Learning` `TensorFlow` `Scikit-learn` `Model Evaluation`
 
-### Machine Learning Intern | CodeAlpha | 02/2026 – 03/2026
+### Machine Learning Intern | Edufy | 02/2026 – 03/2026
 
 Worked on ML-focused tasks and project-based learning as part of a remote internship program.
 
