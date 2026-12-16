@@ -18,13 +18,16 @@
 <br/>
 
 <div align="center">
+  <a href="https://bipinjr.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-bipinjr.vercel.app-1E1B4B?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="mailto:abipin10373@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-312E81?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/bipinjr">
     <img src="https://img.shields.io/badge/GitHub-Profile-4C1D95?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/bipin-a">
+  <a href="https://www.linkedin.com/in/bipinjr">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </div>
