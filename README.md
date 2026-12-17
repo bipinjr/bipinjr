@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f0c29,35:302b63,70:6a11cb,100:2575fc&text=BIPIN%20A&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%7C%20AI%20%2F%20ML%20%7C%20Full-Stack%20Development&descAlignY=58&descSize=18" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f0c29,35:302b63,70:6a11cb,100:2575fc&text=BIPIN%20A&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%7C%20AI%20%2F%20ML%20%7C%20Full-Stack%20Development&descAlignY=58&descSize=18" alt="Bipin A (bipinjr)" />
 </div>
 
 <div align="center">
@@ -43,6 +43,8 @@
 ---
 
 ## About
+
+I'm **Bipin A** (bipinjr), a full-stack developer in Bengaluru. Portfolio: [bipinjr.vercel.app](https://bipinjr.vercel.app/) · LinkedIn: [linkedin.com/in/bipinjr](https://www.linkedin.com/in/bipinjr)
 
 Third-year BCA student with internship experience across **full-stack engineering** and AI/ML, focused on building production-minded systems that combine strong software fundamentals, applied intelligence, and modern developer tooling. My work centers on scalable backend systems, intelligent user-facing products, cloud-oriented deployment practices, and end-to-end product engineering with a recruiter-friendly emphasis on execution, maintainability, and impact.
 
