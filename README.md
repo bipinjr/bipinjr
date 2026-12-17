@@ -44,7 +44,7 @@
 
 ## About
 
-I'm **Bipin A** (bipinjr), a full-stack developer in Bengaluru. Portfolio: [bipinjr.vercel.app](https://bipinjr.vercel.app/) · LinkedIn: [linkedin.com/in/bipinjr](https://www.linkedin.com/in/bipinjr)
+I'm **Bipin A** (Bipin Anthony, bipinjr), a full-stack developer in Bengaluru, Karnataka. Portfolio: [bipinjr.vercel.app](https://bipinjr.vercel.app/) · LinkedIn: [linkedin.com/in/bipinjr](https://www.linkedin.com/in/bipinjr)
 
 Third-year BCA student with internship experience across **full-stack engineering** and AI/ML, focused on building production-minded systems that combine strong software fundamentals, applied intelligence, and modern developer tooling. My work centers on scalable backend systems, intelligent user-facing products, cloud-oriented deployment practices, and end-to-end product engineering with a recruiter-friendly emphasis on execution, maintainability, and impact.
 
