@@ -91,8 +91,6 @@ I approach development with an engineering-first mindset: design clean architect
 | MLOps Foundations | Intermediate | Model optimization, evaluation discipline, ML infrastructure awareness, CI/CD-oriented engineering |
 | Applied AI Products | Advanced | Healthcare ML prototypes, rescue platforms, real-world AI-enabled workflows |
 
-</details>
-
 ---
 
 ## Featured Projects
@@ -110,7 +108,7 @@ I approach development with an engineering-first mindset: design clean architect
   | Scale | Seven-class speech emotion classification workflow |
   | Performance | Compared SVM, Random Forest, and MLP models for best-fit accuracy |
   | Impact | Demonstrated practical audio AI capabilities for applied ML portfolios |
-  | Repository | [GitHub](https://github.com/bipinjr) |
+  | Repository | [CodeAlpha_Emotion_Recognition_from_Speech](https://github.com/bipinjr/CodeAlpha_Emotion_Recognition_from_Speech) |
 
   This project reflects a strong AI engineering foundation through feature extraction, model benchmarking, and disciplined experimentation. It highlights the ability to move beyond toy notebooks into structured comparative analysis, which is essential for building reliable ML systems.
 
@@ -125,11 +123,11 @@ I approach development with an engineering-first mindset: design clean architect
 
   | Metric | Details |
   |---|---|
-  | Stack | React, Python, OpenCV |
+  | Stack | React, TypeScript, Supabase, face-api (in-browser face recognition) |
   | Scale | Registration, check-in, facial recognition attendance, organiser dashboard |
   | Performance | Reduced manual verification overhead and improved entry efficiency |
   | Impact | Deployed live for institutional use at [klesnc.online](https://klesnc.online) |
-  | Repository | [GitHub](https://github.com/bipinjr) |
+  | Repository | [klesnc](https://github.com/bipinjr/klesnc) |
 
   This system demonstrates product engineering maturity by combining frontend usability, backend logic, and computer vision into one operational solution. It also showcases leadership experience through technical ownership and deployment in a live event environment.
 
@@ -148,7 +146,7 @@ I approach development with an engineering-first mindset: design clean architect
   | Scale | Multi-role rescue reporting, case management, adoption tracking |
   | Performance | Real-time data workflows for faster response coordination |
   | Impact | Improved visibility and coordination for rescue and welfare operations |
-  | Repository | [GitHub](https://github.com/bipinjr) |
+  | Repository | [Dev_06](https://github.com/bipinjr/Dev_06) |
 
   RESQ! stands out as a mission-driven platform with a strong systems design perspective. It combines spatial data, real-time backend capabilities, and role-based permissions to solve a practical coordination problem with measurable social relevance.
 
@@ -197,7 +195,7 @@ Worked on ML-focused tasks and project-based learning as part of a remote intern
 | Product Leadership | Served as Tech Lead and delivered a live event management platform |
 | Applied AI Portfolio | Developed projects in speech emotion recognition, healthcare ML, and intelligent rescue coordination |
 | Open Source | Accepted contributor — ELUSOC 2026 |
-| Hackathons | Built SELLEZY, an AI Retail Intelligence Suite, with Team Brainstorm |
+| Hackathons | Built [SELLEZY](https://retail-intelligence-hub.vercel.app), an AI Retail Intelligence Suite, with Team Brainstorm |
 
 </div>
 
