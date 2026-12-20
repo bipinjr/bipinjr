@@ -196,6 +196,10 @@ Worked on ML-focused tasks and project-based learning as part of a remote intern
 | Applied AI Portfolio | Developed projects in speech emotion recognition, healthcare ML, and intelligent rescue coordination |
 | Open Source | Accepted contributor — ELUSOC 2026 |
 | Hackathons | Built [SELLEZY](https://retail-intelligence-hub.vercel.app), an AI Retail Intelligence Suite, with Team Brainstorm |
+| Tech Anveshanam 2026 | 1st place and the Project Excellence Award (KLE SNC BCA Dept) for [Scam Decoder](https://scam-decoder-jr.vercel.app), a cybersecurity tool |
+| Colossus 3.0 | Best Technical Implementation with Team Zenith at a national-level 24-hour hackathon, Dr. Ambedkar Institute of Technology, Bengaluru |
+| Research | Co-authored "Pattern of an AI Playwright", presented at St. Francis College's National Level Students' Conference 2026 |
+| Campus Ambassador | Code-A-Nova, representing KLE SNC |
 
 </div>
 
