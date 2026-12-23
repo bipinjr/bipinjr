@@ -10,7 +10,7 @@ I build web apps and AI tools that people in India can actually use: in their ow
 
 | Project | What it does | Links |
 |---|---|---|
-| **DECODR** | Checks a suspicious message, voice note, screenshot, QR code or link, says whether it's a scam and points out each trick it uses, in 15 Indian languages. Runs as a web app, an Android app, a browser extension and a Telegram bot. Best Technical Implementation at Colossus 3.0. | [Live](https://decodrjr.vercel.app) · [Code](https://github.com/bipinjr/decodr-) |
+| **DECODR** | Checks a suspicious message, voice note, screenshot, QR code or link, says whether it's a scam and points out each trick it uses, in 15 Indian languages. Runs as a web app, an Android app, a browser extension and a Telegram bot. Built for HACKSPARK 2026, then won Best Technical Implementation at Colossus 3.0. | [Live](https://decodrjr.vercel.app) · [Code](https://github.com/bipinjr/decodr-) |
 | **Yojana Saathi** | An AI agent that works out which of 27 central government schemes a person qualifies for, explains why, and drafts the application. Takes text, voice or a photo of a document, in 10 Indian languages. Built for the BharatAgentic hackathon. | [Live](https://yoajana-saathi.vercel.app) · [Code](https://github.com/bipinjr/Yoajana-Saathi) |
 | **HackMarch 2.0 platform** | Registration, admin dashboard and in-browser face-recognition check-in for KLE SNC's hackathon on 28 March 2026, where I was Tech Lead. | [Live](https://klesnc.online) · [Code](https://github.com/bipinjr/klesnc) |
 | **RESQ** | Citizens report a street animal in distress with photos and a map pin; NGOs claim and track the rescue; nearby clinics show on a map. 1st place at the ABBS Bangalore Autonomous Hackathon. | [Code](https://github.com/bipinjr/Dev_06) |
